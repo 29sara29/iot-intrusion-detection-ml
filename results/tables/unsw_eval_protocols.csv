@@ -1,0 +1,10 @@
+model,method,accuracy_mean,accuracy_sd,error_mean,error_sd,f1_mean,f1_sd,precision_mean,precision_sd,recall_mean,recall_sd,specificity_mean,specificity_sd,time_s
+KNN,Holdout 70/30,0.8954,NA,0.1046,NA,0.8794,NA,0.8841,NA,0.8748,NA,0.9113,NA,NA
+Decision tree,Holdout 70/30,0.9012,NA,0.0988,NA,0.8858,NA,0.8926,NA,0.8791,NA,0.9182,NA,NA
+Decision tree,Random sampling (10 repeated holdouts),0.9018,0.0025,0.0982,0.0025,0.8876,0.0027,0.8851,0.0075,0.8903,0.0076,0.9106,0.0072,NA
+KNN,Random sampling (10 repeated holdouts),0.9002,0.0034,0.0998,0.0034,0.8845,0.0038,0.8929,0.006,0.8762,0.0058,0.9188,0.0053,NA
+Decision tree,10-fold cross-validation,0.9013,0.0079,0.0987,0.0079,0.8867,0.0099,0.8882,0.0184,0.886,0.0259,0.9132,0.0182,NA
+KNN,10-fold cross-validation,0.9022,0.0049,0.0978,0.0049,0.8868,0.0054,0.8952,0.0101,0.8786,0.0086,0.9203,0.0089,NA
+KNN,"Leave-one-out (21,007 train flows)",0.9031,NA,0.0969,NA,0.8881,NA,0.8951,NA,0.8811,NA,0.9201,NA,15.42
+Decision tree,"Leave-one-out (2,000-flow subsample)",0.8658,NA,0.1342,NA,0.8476,NA,0.8414,NA,0.8539,NA,0.875,NA,94.21
+Decision tree,"10-fold CV (same 2,000-flow subsample)",0.8603,NA,0.1397,NA,0.8405,NA,0.8398,NA,0.8448,NA,0.8723,NA,NA

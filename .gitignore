@@ -1,0 +1,12 @@
+# datasets (too large for GitHub)
+data/
+
+# RStudio personal files
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# system files
+Thumbs.db
+desktop.ini

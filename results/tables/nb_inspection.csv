@@ -1,0 +1,12 @@
+class,raw_rows,rows_with_NA,rows_with_inf,duplicates,clean_rows,sampled
+benign,49548,0,0,9153,40395,3000
+gafgyt.combo,59718,0,0,0,59718,3000
+gafgyt.junk,29068,0,0,0,29068,3000
+gafgyt.scan,29849,0,0,0,29849,3000
+gafgyt.tcp,92141,0,0,6914,85227,3000
+gafgyt.udp,105874,0,0,5692,100182,3000
+mirai.ack,102195,0,0,0,102195,3000
+mirai.scan,107685,0,0,0,107685,3000
+mirai.syn,122573,0,0,0,122573,3000
+mirai.udp,237665,0,0,0,237665,3000
+mirai.udpplain,81982,0,0,0,81982,3000

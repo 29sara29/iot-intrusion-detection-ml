@@ -1,0 +1,11 @@
+class,n,KNN_pct_attack,Tree_pct_attack
+Analysis,27,37,33.3
+Backdoor,21,100,100
+DoS,215,95.3,98.6
+Exploits,1514,96.6,98.1
+Fuzzers,1116,64.2,63.2
+Generic,433,100,100
+Normal,5076,8.9,8.2
+Reconnaissance,501,97.8,97.8
+Shellcode,86,98.8,97.7
+Worms,9,100,100

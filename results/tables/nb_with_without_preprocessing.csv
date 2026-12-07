@@ -1,0 +1,8 @@
+method,variant,dims,parameter,ari_test,purity_class,purity_botnet,f1_attack,noise_pct,time_s
+K-means,A. raw values (115 attributes),115,k = 14,0.014,0.158,0.516,0.952,0,91.85
+K-means,B. z-score only (115),115,k = 14,0.571,0.652,0.924,0.999,0,15.49
+DBSCAN,B. z-score only (115),115,"eps = 2.306, minPts = 230 (8 clusters)",0.363,0.462,0.809,0.993,4.776,23.01
+K-means,C. signed log + z-score (115),115,k = 14,0.524,0.613,0.935,0.999,0,15.63
+DBSCAN,C. signed log + z-score (115),115,"eps = 3.796, minPts = 230 (8 clusters)",0.363,0.462,0.809,0.994,4.685,31.86
+K-means,"D. signed log + z-score + PCA (13, final)",13,k = 14,0.515,0.6,0.936,0.999,0,1.41
+DBSCAN,"D. signed log + z-score + PCA (13, final)",13,"eps = 1.135, minPts = 26 (20 clusters)",0.516,0.632,0.937,0.995,2.58,3.27

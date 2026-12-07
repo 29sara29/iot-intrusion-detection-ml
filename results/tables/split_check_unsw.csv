@@ -1,0 +1,11 @@
+class,full,sample,train,test
+Analysis,0.3,0.3,0.3,0.3
+Backdoor,0.23,0.23,0.23,0.23
+DoS,2.4,2.4,2.4,2.39
+Exploits,16.83,16.83,16.83,16.83
+Fuzzers,12.4,12.4,12.4,12.4
+Generic,4.82,4.82,4.82,4.81
+Normal,56.41,56.4,56.39,56.41
+Reconnaissance,5.57,5.57,5.57,5.57
+Shellcode,0.96,0.96,0.96,0.96
+Worms,0.11,0.11,0.11,0.1

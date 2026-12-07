@@ -1,0 +1,3 @@
+dataset,model,parameter,accuracy,precision,recall,specificity,f1,time_s
+unsw,KNN,k = 11,0.8954,0.8841,0.8748,0.9113,0.8794,11.71
+unsw,Decision tree,42 leaves,0.9012,0.8926,0.8791,0.9182,0.8858,2.82

@@ -1,0 +1,3 @@
+method,parameters,n_clusters,noise_pct_test,silhouette_train,davies_bouldin_train,ari_test,purity_class_test,purity_botnet_test,f1_attack_test
+K-means,k = 14,14,0,0.78,0.949,0.515,0.6,0.936,0.999
+DBSCAN,"eps = 1.135, minPts = 26",20,2.58,0.813,0.477,0.516,0.632,0.937,0.995

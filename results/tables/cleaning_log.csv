@@ -1,0 +1,8 @@
+dataset,step,rows,cols
+UNSW,0. Integration (train + test merged),257673,45
+UNSW,1. Selection: drop identifier 'id',257673,44
+UNSW,2. Missing: '-' in service -> 'none',257673,44
+UNSW,3. Erroneous: binary flag forced to 0/1,257673,44
+UNSW,4. Erroneous: remove exact duplicates,162745,44
+UNSW,5. Erroneous: remove conflicting labels,151239,44
+UNSW,6. Typing: factors + rare levels -> 'other',151239,44
